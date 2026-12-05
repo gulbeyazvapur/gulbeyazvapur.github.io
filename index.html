@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gülbeyaz Vapur, Computer Engineering student at Biruni University. Selected projects in applied AI, data analytics, and software development.">
+<title>Gülbeyaz Vapur — Portfolio</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#101119;--panel:#191b26;--line:#35364a;--text:#f5f1ff;--muted:#bdbbd0;--mint:#a3eedb;--lav:#c9b5fa;--serif:"Instrument Serif",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.65 var(--sans)}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:5px}
+a:hover{color:var(--mint)}
+.wrap{width:min(1120px,calc(100% - 3rem));margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-5rem;background:var(--mint);color:var(--bg);padding:.5rem 1rem;z-index:5}
+.skip:focus{top:1rem}
+header{border-bottom:1px solid var(--line)}
+.bar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:1.25rem}
+.brand,.nav a{text-decoration:none}
+.brand{font-weight:700;white-space:nowrap;display:inline-flex;gap:.7rem;align-items:center}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid #7865a2;color:var(--lav);font:1.25rem/1 var(--serif)}
+.nav{display:flex;gap:clamp(.8rem,3vw,2rem);flex-wrap:wrap}
+.nav a{font-size:.875rem;color:var(--muted)}
+.nav a:hover{color:var(--mint)}
+section{scroll-margin-top:1.5rem}
+.hero{padding-block:clamp(3rem,8vw,6.5rem);text-align:center;border-bottom:1px solid var(--line)}
+.hero .intro{margin-inline:auto}
+.hero .actions{justify-content:center}
+.kicker{margin:0 0 1.2rem;color:var(--mint);font-weight:600;font-size:.875rem;letter-spacing:.085em;text-transform:uppercase}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;line-height:.94}
+h1{font-size:clamp(4.1rem,8.8vw,8rem);margin:0 0 1.5rem}
+h1 span{color:var(--lav);font-style:italic}
+.intro,.bodycopy{max-width:51ch;color:var(--muted)}
+.intro{font-size:1.0625rem}
+.actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin-top:1.8rem}
+.button{padding:.62rem 1.05rem;border:1px solid var(--line);border-radius:7px;text-decoration:none;font-weight:600;font-size:.875rem}
+.button.primary{background:var(--mint);color:#142521;border-color:var(--mint)}
+.button.primary:hover{background:#caf9ee}
+.block{padding-block:4.65rem;border-bottom:1px solid var(--line)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.75rem}
+h2{font-size:clamp(3rem,6vw,5.25rem);margin:0}
+.section-head a{font-size:.875rem;color:var(--mint)}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:1.3rem;display:flex;flex-direction:column;min-height:285px}
+.category{font-size:.875rem;font-weight:600;color:var(--lav);margin-bottom:1rem}
+.card:nth-child(2) .category{color:var(--mint)}
+.card h3{font-size:1.2rem;line-height:1.3;margin-bottom:.75rem}
+.card p:not(.category),.role p{color:var(--muted)}
+.tags{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.tags li{font-size:.875rem;padding:.14rem .57rem;background:#26283a;border-radius:5px;color:#e1def1}
+.repo{display:inline-block;color:var(--mint);font-size:.875rem;margin:0 0 .9rem}
+.columns{display:grid;grid-template-columns:.72fr 1.28fr;gap:3rem}
+.role+.role,.stack+.stack{border-top:1px solid var(--line);padding-top:1.1rem;margin-top:1.1rem}
+.role h3,.stack h3{margin-bottom:.3rem;font-size:1.07rem}
+.role p{margin-bottom:0}
+.role .org{color:var(--lav);font-size:.875rem;margin-bottom:.55rem}
+.stack .tags{margin-top:.55rem}
+footer{padding-block:3.25rem}
+.footer-row{display:flex;justify-content:space-between;align-items:end;gap:1.25rem;flex-wrap:wrap}
+.footer-row .actions{margin-top:0}
+@media(max-width:850px){.projects{grid-template-columns:1fr}.card{min-height:0}.tags{margin-top:.4rem}}
+@media(max-width:650px){.wrap{width:calc(100% - 2rem)}.bar{min-height:0;align-items:flex-start;flex-direction:column;padding-block:1rem;gap:.65rem}.columns{grid-template-columns:1fr}.block{padding-block:3rem}.columns{gap:1.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">GV</span>Gülbeyaz Vapur</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#technologies">Technologies</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <p class="kicker">Computer Engineering · Biruni University</p>
+      <h1 id="name">Gülbeyaz <span>Vapur</span></h1>
+      <p class="intro">I'm a final-year Computer Engineering student interested in applied AI, data analytics, and applications built with local language models.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects">Explore projects</a>
+        <a class="button" href="https://github.com/gulbeyazvapur">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projects" aria-labelledby="projects-title">
+    <div class="section-head"><h2 id="projects-title">Selected projects</h2><a href="https://github.com/gulbeyazvapur?tab=repositories">GitHub repositories</a></div>
+    <div class="projects">
+      <article class="card">
+        <p class="category">Applied AI</p>
+        <h3>Computer Engineering Course Assistant</h3>
+        <p>A local retrieval-augmented generation assistant for course materials, built during the Microsoft AI Innovators program.</p>
+        <ul class="tags" aria-label="Technologies"><li>Foundry Local</li><li>FastAPI</li><li>React</li><li>SQLite</li></ul>
+      </article>
+      <article class="card">
+        <p class="category">Graduation project</p>
+        <h3>Voronoi-Based UAV Path Planning</h3>
+        <p>A simulation comparing Voronoi with Dijkstra and grid-based A* on path length, obstacle clearance, and runtime.</p>
+        <a class="repo" href="https://github.com/gulbeyazvapur/voronoi-rota-planlama">View project on GitHub</a>
+        <ul class="tags" aria-label="Methods"><li>Python</li><li>Voronoi</li><li>A*</li></ul>
+      </article>
+      <article class="card">
+        <p class="category">Machine learning research</p>
+        <h3>Diabetic Retinopathy Severity Grading</h3>
+        <p>Compared cross-entropy and ordinal classification with ResNet50 on EyePACS and evaluated generalization on APTOS.</p>
+        <ul class="tags" aria-label="Methods and datasets"><li>ResNet50</li><li>EyePACS</li><li>APTOS</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block columns" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Experience<br>&amp; community</h2>
+    <div>
+      <article class="role">
+        <h3>Software Intern</h3>
+        <p class="org">ERA RF Haberleşme Teknolojileri</p>
+        <p>Built a mobile task and project tracker with React Native and Expo, backed by an ASP.NET Core API, PostgreSQL, and Azure App Service.</p>
+      </article>
+      <article class="role">
+        <h3>HSD Biruni President &amp; Campus Ambassador</h3>
+        <p class="org">Huawei Student Developers</p>
+        <p>I lead the Biruni student club and contribute to HSD's Social Responsibility Committee.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block columns" id="technologies" aria-labelledby="technologies-title">
+    <h2 id="technologies-title">Technologies</h2>
+    <div>
+      <div class="stack"><h3>AI &amp; data</h3><ul class="tags"><li>Python</li><li>PyTorch</li><li>scikit-learn</li><li>Power BI</li></ul></div>
+      <div class="stack"><h3>Application development</h3><ul class="tags"><li>FastAPI</li><li>ASP.NET Core</li><li>TypeScript</li><li>React</li><li>Expo</li></ul></div>
+      <div class="stack"><h3>Databases &amp; tools</h3><ul class="tags"><li>PostgreSQL</li><li>SQLite</li><li>Docker</li><li>Git</li></ul></div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer-row">
+    <h2>Get in touch</h2>
+    <div class="actions">
+      <a class="button primary" href="https://www.linkedin.com/in/gulbeyazvapur/">LinkedIn</a>
+      <a class="button" href="https://github.com/gulbeyazvapur">GitHub</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
